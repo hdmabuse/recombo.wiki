@@ -1,0 +1,3 @@
+**Mundo Pequeno**   
+**(Museu de Arte Moderna Aloisio Magalhães \- MAMAM, Recife / 2006\)**  
+Entre maio e julho de 2006, o coletivo Re:combo integrou uma exposição no Museu de Arte Moderna Aloísio Magalhães (MAMAM-Recife) com uma instalação que explorava a relação entre a cidade e o museu. A obra, concebida coletivamente, preencheu o espaço expositivo com lambe-lambes criados a partir de imagens enviadas por membros do grupo em diversas cidades espalhadas pelo mundo, formando uma "cidade imaginária", enquanto sons coletados eram reproduzidos no local. O projeto incluía ainda um vídeo desse processo e a experiência de ver esses lambe-lambes antes de chegar ao museu, pelas ruas do Recife, conectando fisicamente museu e espaço urbano. 
