@@ -1,0 +1,4 @@
+**Rádio Re:combo**  
+**(Transmídia Itaú Cultural, Sao Paulo / 2004\)**
+
+A apresentação uniu [performance musical e instalação interativa](https://archive.org/details/recombo-performance-transmidia), utilizando uma aplicação web para exibir em telas a interface do software multiusuário Rádio Re:combo. Sons coletados globalmente via web – por meio de uma "chamada por ruídos e imagens" – foram mixados com ritmos regionais em uma interface inspirada no modo de sequenciar da Roland 808\. Após a performance, o espaço virou uma instalação interativa, onde o público manipulava fragmentos de som/vídeo localmente no ambiente expositivo, ou remotamente via Internet, um intervindo no outro por usar o mesmo aplicativo.   
