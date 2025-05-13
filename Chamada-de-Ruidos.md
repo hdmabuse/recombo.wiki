@@ -1,6 +1,6 @@
 `/////////////////////////////////////////
-RE:COMBO RADIO: checking the re:combination
-//////////////////////////////////////////
+`RE:COMBO RADIO: checking the re:combination
+`//////////////////////////////////////////
 
 Call for Noises
 
@@ -17,6 +17,4 @@ Sponsor:
 
 _Questions and support_
 If you have questions about RECOMBO RADIO, please send them to info@manguebit.org.br. For technical matters, contact us at webinfo@manguebit.org.br.
-
-
 `
