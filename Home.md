@@ -31,3 +31,49 @@ O caminho proposto é de:
 * Livro - Funciona como uma Síntese de reflexão proposta, com a história documentada do coletivo em diálogo com edições das entrevistas. Tanto edições quanto escrita realizadas por Débora Nascimento, jornalista especializada em cultura com trajetória consolidada em Pernambuco, trará  para o projeto, e em especial para o livro, uma análise detalhada da história do coletivo Re:combo, fundamentada em décadas de cobertura crítica de da produção artística pernambucana. Combinando pesquisa documental, a edição das entrevistas com integrantes e convidados, com objetivo de compreender a interseção entre cultura digital, resistência criativa e memória cultural no contexto nordestino.
 * Lançamento - contará com mesas de debates, oficina e performance aberta, tudo documentado e disponibilizado pelo site para acesso posterior.
 Espalhar as sementes do re:combo significa atualizar essas estratégias, refletindo sobre os modos de criação e circulação cultural contemporâneos e ajudando a desenhar em Pernambuco caminhos possíveis para o que ainda está por vir.
+
+# Mídias
+
+## performances
+[Rádio Re:combo (Isto é Música?/!, Rio de Janeiro / 2005)](https://archive.org/details/ReCombo_CCBB) <P>
+[Rádio Re:combo (Transmídia Itaú Cultural, São Paulo /2004)](https://archive.org/details/recombo-performance-transmidia) <P>
+[Rádio Re:combo (Performance Porto Musical, Recife / 2004)](https://archive.org/details/re-combo-02) <P>
+
+## vídeos
+[Ta como o diabo gosta, 2005](https://archive.org/details/ReCombo_Video/ReCombo_Video_03_TahComoODiaboGosta.mpg) <P>
+[1samba1, 2004](https://archive.org/details/ReCombo_Video/ReCombo_Video_04_1samba1.mpg) <P>
+[Voice of Re:combo, 2003](https://archive.org/details/ReCombo_Video/ReCombo_Video_05_VoiceOfRecombo.mov) <P>
+[Dragao Chines, 2002](https://archive.org/details/ReCombo_Video/ReCombo_Video_01_ReCombo_DragaoChines.avi) <P>
+
+## músicas
+[Um sambinha](https://archive.org/details/recombo/01_Re-combo_umsambinha.mp3) <P>
+[Cabocoxossi](https://archive.org/details/recombo/02_Re-combo_cabocoxossi.mp3) <P>
+[Pamonha](https://archive.org/details/recombo/ReCombo_Pamonha.mp3) <P>
+[Pesadelo](https://archive.org/details/recombo/ReCombo_Pesadelo.mp3) <P>
+[Você não me amava - Chico Corrêa Janjão Mix](https://archive.org/details/recombo/ReCombo_VcNaoMeAmavaChicoCorreaJanjaoMix.mp3) <P>
+[Alih 2.0](https://archive.org/details/recombo/ReCombo_alih20_b.mp3) <P>
+[Alih 3.0](https://archive.org/details/recombo/ReCombo_alih3.mp3) <P>
+[Com certeza eu vou](https://archive.org/details/recombo/ReCombo_comCertezaEuVou.mp3) <P>
+[Curupira N0-Age Mix](https://archive.org/details/recombo/ReCombo_curupira_N0-AgeMix.mp3) <P>
+[Viola Ciranda](https://archive.org/details/recombo/ReCombo_violaciranda_mix01.mp3) <P>
+[Voice of Re:combo](https://archive.org/details/recombo/ReCombo_voiceOfRecombo.mp3) <P>
+[Tá como o diabo gosta](https://archive.org/details/recombo/TahComoODiaboGosta_12.mp3) <P>
+[pauseandplay, 2004](https://archive.org/details/PingfmReCombo) <P>
+
+
+## Translocal Mixer
+[Abertura](https://archive.org/details/recombo/ReCombo_00-abertura.mp3) <P>
+[Bairro do Recife](https://archive.org/details/recombo/ReCombo_01-BairroDoRecife.mp3) <P>
+[Santo Antônio](https://archive.org/details/recombo/ReCombo_02-StoAntonio.mp3) <P>
+[Bairro de São José](https://archive.org/details/recombo/ReCombo_03-SaoJose.mp3) <P>
+[Afogados](https://archive.org/details/recombo/ReCombo_04-Afogados.mp3) <P>
+[Casa Amarela](https://archive.org/details/recombo/ReCombo_05-casaAmarela.mp3) <P>
+[Boa Vista](https://archive.org/details/recombo/ReCombo_06-boaVista.mp3) <P>
+[Candeias](https://archive.org/details/recombo/ReCombo_07-Candeias.mp3) <P>
+
+
+
+
+
+
+
